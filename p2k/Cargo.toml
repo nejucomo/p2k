@@ -1,5 +1,5 @@
 [package]
-name = "zm-post"
+name = "p2k"
 version = "0.1.0"
 edition.workspace = true
 

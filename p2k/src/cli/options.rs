@@ -1,6 +1,6 @@
 use clap::Parser;
 
-/// The `znailmail` cli
+/// p2k: the post-to-key cli tool
 ///
 /// Have fun!
 #[derive(Debug, Parser)]

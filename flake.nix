@@ -25,7 +25,7 @@
         nativeBuildInputs = with pkgs; [ rustToolchain ];
 
         defaultPkg = pkgs.rustPlatform.buildRustPackage {
-          pname = "znailmail";
+          pname = "p2k";
           version = "0.1.0";
 
           src = ./.;
@@ -37,7 +37,7 @@
           inherit nativeBuildInputs buildInputs;
 
           meta = with pkgs.lib; {
-            homepage = "https://github.com/nejucomo/znailmail";
+            homepage = "https://github.com/nejucomo/${pname}";
             license = licenses.mit;
             maintainers = [ ];
           };

@@ -1,5 +1,5 @@
 [workspace]
-members = ["zm-post"]
+members = ["p2k"]
 resolver = "3"
 
 [workspace.package]
