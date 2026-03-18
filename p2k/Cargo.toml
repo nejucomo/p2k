@@ -6,6 +6,7 @@ edition.workspace = true
 [dependencies]
 clap.workspace = true
 color-eyre.workspace = true
-iroh.workspace = true
+ed25519-dalek = { version = "3.0.0-pre.6", features = ["rand_core"] }
+# iroh.workspace = true
 serde.workspace = true
 tokio = { workspace = true, features = ["macros", "rt-multi-thread"] }
