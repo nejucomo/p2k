@@ -7,6 +7,8 @@ edition.workspace = true
 clap.workspace = true
 color-eyre.workspace = true
 ed25519-dalek = { version = "3.0.0-pre.6", features = ["rand_core"] }
+rand.workspace = true
 # iroh.workspace = true
 serde.workspace = true
 tokio = { workspace = true, features = ["macros", "rt-multi-thread"] }
+x25519-dalek = { workspace = true, features = ["static_secrets"] }
