@@ -2,23 +2,23 @@
 
 pub mod cli;
 
-/// A [Courier] capability enables delivering a sealed message to a recipient via best effort
+/// The (best effort) capability to deliver a sealed message to an associated [Recipient]
 pub struct Courier {}
 
-/// A [Recipient] capability consists of a pair of [RouteAuthorizer] and [Unsealer] capabilities
+/// The combined capabilities of a [RouteAuthorizer] and [Unsealer]
 pub struct Recipient {}
 
-/// A [RouteAuthorizer] capability authorizes [Route]s, authenticatable by a [Sigil] capability
+/// The capability to authorize [Route]s, authenticatable by a [Sigil]
 pub struct RouteAuthorizer {}
 
-/// A [Route] capability consists of a pair of [Sealer] and [Courier] capabilities
+/// The combined capabilities a [Sealer] and [Courier]
 pub struct Route {}
 
-/// A [Sealer] capability encrypts messages such that only the associated [Unsealer] may decrypt them
+/// The capability to encrypt a message to the corresponding [Unsealer]
 pub struct Sealer {}
 
-/// A [Sigil] capability verifies that one or more [Route]s were authorized by the corresponding [Recipient]
+/// The human-legible capability to verify that a corresponding [Recipient] authorizes a [Route]
 pub struct Sigil {}
 
-/// An [Unsealer] capability recovers message plaintext from a payload constructed by a corresponding [Sealer]
+/// The capability to recover a message from the corresponding [Sealer]
 pub struct Unsealer {}

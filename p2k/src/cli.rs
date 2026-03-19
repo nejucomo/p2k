@@ -1,3 +1,4 @@
+//! The programmatic API provided by the `p2k` cli tool
 mod options;
 
 use clap::Parser as _;
